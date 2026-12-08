@@ -279,6 +279,13 @@ table.pt{min-width:620px}
 .nph-photo span:nth-child(2){background:linear-gradient(135deg,#c8b48a,#4a2f26)}.nph-photo span:nth-child(3){background:linear-gradient(135deg,#e6d9b8,#a8b89a)}
 .nph-pt{display:flex;justify-content:space-between;align-items:center;background:#2b1d16;color:#faf3dc;border-radius:14px;padding:10px 14px}.nph-pt small{font-size:10.5px;letter-spacing:.1em;color:#8aa17a;font-weight:700}.nph-pt b{font-size:18px}
 @media (max-width:640px){.napp{grid-template-columns:1fr}.napp-list{grid-template-columns:1fr}.napp-phone{order:-1}.nph{width:210px}}
+.napp-head{grid-column:1/-1;position:relative}
+.napp-head h3{margin-bottom:0}
+.lesson-h{margin:8px 0 18px}
+.lesson-h span{display:block;font-size:12px;letter-spacing:.2em;font-weight:700;color:var(--accent);margin-bottom:6px}
+.lesson-h h3{margin:0 0 8px;font:700 clamp(21px,4.4vw,28px)/1.4 var(--serif)}
+.lesson-h p{margin:0;color:var(--muted);line-height:1.75}
+@media (max-width:640px){.napp-phone{order:0}}
 .rq-links{display:flex;flex-direction:column;align-items:center;gap:10px}
 .rq.end .rq-more.blog{background:var(--accent);color:#fff}
 </style>
@@ -319,9 +326,11 @@ table.pt{min-width:620px}
       <dt>Welcome</dt><dd>회원님의 지인과 가족도 자유롭게 방문해 편하게 기다리실 수 있습니다. 필요하실 때 언제든 함께 오세요.</dd>
     </dl>
     <div class="napp" id="app">
-      <div class="napp-txt">
+      <div class="napp-head">
         <span class="napp-eye">NARO APP · 회원 전용</span>
         <h3>레슨이 끝나도,<br>나로의 관리는 계속됩니다.</h3>
+      </div>
+      <div class="napp-txt">
         <p>나로필라테스는 회원님만을 위한 전용 앱을 운영합니다. 예약과 연락부터 레슨 기록까지, 스튜디오 밖에서도 나의 변화를 한 곳에서 이어갑니다.</p>
         <ol class="napp-list">
           <li><b>예약과 연락</b><span>수업 예약과 스튜디오 안내, 필요한 연락을 앱에서 한 번에.</span></li>
@@ -340,6 +349,11 @@ table.pt{min-width:620px}
           <div class="nph-pt"><small>NARO PASS</small><b>84P</b></div>
         </div>
       </div>
+    </div>
+    <div class="lesson-h">
+      <span>LESSON</span>
+      <h3>나로의 레슨 안내</h3>
+      <p>나에게 맞는 방식으로 시작하세요. 1:1 개인 레슨과 오리지널 패스 그룹 레슨, 두 가지로 운영합니다.</p>
     </div>
     <div class="res">
       <div class="cls"><i class="en">Private Lesson (P.C) 1:1</i><b>개인 레슨 1:1</b><em>온전히 나에게 집중하는 밀도 있는 레슨</em><span>필라테스 전문 가이드와 함께하는 맞춤 집중 케어를 통해 당신의 몸에 최적화된 움직임을 경험합니다.</span></div>
