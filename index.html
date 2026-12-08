@@ -258,7 +258,7 @@ details.best .bprice strong{font:700 30px/1.2 var(--serif);margin-right:6px}
 .op-link{display:inline-block;margin-top:4px;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg)!important;text-decoration:none;font-weight:700;font-size:15px}
 .op-link:hover{filter:brightness(1.15)}
 table.pt{min-width:620px}
-.napp{margin-top:36px;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,4vw,44px);align-items:center;background:var(--hero);color:#faf3dc;border-radius:28px;padding:clamp(26px,5vw,52px);overflow:hidden;position:relative}
+.napp{margin:36px 0 28px;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,4vw,44px);align-items:center;background:var(--hero);color:#faf3dc;border-radius:28px;padding:clamp(26px,5vw,52px);overflow:hidden;position:relative}
 .napp:before{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(138,161,122,.35),transparent 70%)}
 .napp-eye{display:inline-block;font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--accent);border:1px solid rgba(138,161,122,.6);padding:6px 12px;border-radius:999px}
 .napp h3{margin:16px 0 12px;font:700 clamp(22px,4.6vw,32px)/1.4 var(--serif);color:#faf3dc}
@@ -269,16 +269,16 @@ table.pt{min-width:620px}
 .napp-list b{display:block;margin-bottom:4px;color:#faf3dc}
 .napp-list span{font-size:14px;line-height:1.65;color:rgba(250,243,220,.72)}
 .napp-phone{display:flex;justify-content:center;position:relative}
-.ph{width:min(240px,100%);background:#faf3dc;color:#2b1d16;border-radius:34px;padding:12px 14px 18px;border:6px solid #120c09;box-shadow:0 24px 60px rgba(0,0,0,.4);display:flex;flex-direction:column;gap:10px;transform:rotate(3deg)}
-.ph-top{display:flex;justify-content:center}.ph-top i{width:70px;height:18px;border-radius:10px;background:#120c09}
-.ph-head{display:flex;justify-content:space-between;align-items:baseline;padding:4px 2px}
-.ph-head small{color:#6b5a4e;font-size:11px}.ph-head b{font:700 16px var(--serif);letter-spacing:.12em}
-.ph-msg{background:#fffaf0;border:1px solid #e6d9b8;border-radius:14px;padding:10px 12px;font-size:12px;line-height:1.6}
-.ph-msg small{display:block;color:#8aa17a;font-weight:700;font-size:10.5px;margin-bottom:2px}
-.ph-photo{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.ph-photo span{aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#d9c9a3,#8aa17a)}
-.ph-photo span:nth-child(2){background:linear-gradient(135deg,#c8b48a,#4a2f26)}.ph-photo span:nth-child(3){background:linear-gradient(135deg,#e6d9b8,#a8b89a)}
-.ph-pt{display:flex;justify-content:space-between;align-items:center;background:#2b1d16;color:#faf3dc;border-radius:14px;padding:10px 14px}.ph-pt small{font-size:10.5px;letter-spacing:.1em;color:#8aa17a;font-weight:700}.ph-pt b{font-size:18px}
-@media (max-width:640px){.napp{grid-template-columns:1fr}.napp-list{grid-template-columns:1fr}.napp-phone{order:-1}.ph{width:210px}}
+.nph{width:min(240px,100%);background:#faf3dc;color:#2b1d16;border-radius:34px;padding:12px 14px 18px;border:6px solid #120c09;box-shadow:0 24px 60px rgba(0,0,0,.4);display:flex;flex-direction:column;gap:10px;transform:rotate(3deg)}
+.nph-top{display:flex;justify-content:center}.nph-top i{width:70px;height:18px;border-radius:10px;background:#120c09}
+.nph-head{display:flex;justify-content:space-between;align-items:baseline;padding:4px 2px}
+.nph-head small{color:#6b5a4e;font-size:11px}.nph-head b{font:700 16px var(--serif);letter-spacing:.12em}
+.nph-msg{background:#fffaf0;border:1px solid #e6d9b8;border-radius:14px;padding:10px 12px;font-size:12px;line-height:1.6}
+.nph-msg small{display:block;color:#8aa17a;font-weight:700;font-size:10.5px;margin-bottom:2px}
+.nph-photo{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.nph-photo span{aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#d9c9a3,#8aa17a)}
+.nph-photo span:nth-child(2){background:linear-gradient(135deg,#c8b48a,#4a2f26)}.nph-photo span:nth-child(3){background:linear-gradient(135deg,#e6d9b8,#a8b89a)}
+.nph-pt{display:flex;justify-content:space-between;align-items:center;background:#2b1d16;color:#faf3dc;border-radius:14px;padding:10px 14px}.nph-pt small{font-size:10.5px;letter-spacing:.1em;color:#8aa17a;font-weight:700}.nph-pt b{font-size:18px}
+@media (max-width:640px){.napp{grid-template-columns:1fr}.napp-list{grid-template-columns:1fr}.napp-phone{order:-1}.nph{width:210px}}
 .rq-links{display:flex;flex-direction:column;align-items:center;gap:10px}
 .rq.end .rq-more.blog{background:var(--accent);color:#fff}
 </style>
@@ -331,13 +331,13 @@ table.pt{min-width:620px}
         </ol>
       </div>
       <div class="napp-phone" aria-hidden="true">
-        <div class="ph">
-          <div class="ph-top"><i></i></div>
-          <div class="ph-head"><small>오늘의 레슨</small><b>NARO</b></div>
-          <div class="ph-msg"><small>가이드 메모</small>골반 정렬이 지난주보다 훨씬 안정적이에요. 호흡에 집중해 주세요.</div>
-          <div class="ph-msg"><small>다음 수업까지 할 일</small>✓ 하루 5분 브리딩<br>✓ 롤다운 10회</div>
-          <div class="ph-photo"><span></span><span></span><span></span></div>
-          <div class="ph-pt"><small>NARO PASS</small><b>84P</b></div>
+        <div class="nph">
+          <div class="nph-top"><i></i></div>
+          <div class="nph-head"><small>오늘의 레슨</small><b>NARO</b></div>
+          <div class="nph-msg"><small>가이드 메모</small>골반 정렬이 지난주보다 훨씬 안정적이에요. 호흡에 집중해 주세요.</div>
+          <div class="nph-msg"><small>다음 수업까지 할 일</small>✓ 하루 5분 브리딩<br>✓ 롤다운 10회</div>
+          <div class="nph-photo"><span></span><span></span><span></span></div>
+          <div class="nph-pt"><small>NARO PASS</small><b>84P</b></div>
         </div>
       </div>
     </div>
