@@ -258,6 +258,29 @@ details.best .bprice strong{font:700 30px/1.2 var(--serif);margin-right:6px}
 .op-link{display:inline-block;margin-top:4px;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg)!important;text-decoration:none;font-weight:700;font-size:15px}
 .op-link:hover{filter:brightness(1.15)}
 table.pt{min-width:620px}
+.napp{margin-top:36px;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,4vw,44px);align-items:center;background:var(--hero);color:#faf3dc;border-radius:28px;padding:clamp(26px,5vw,52px);overflow:hidden;position:relative}
+.napp:before{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(138,161,122,.35),transparent 70%)}
+.napp-eye{display:inline-block;font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--accent);border:1px solid rgba(138,161,122,.6);padding:6px 12px;border-radius:999px}
+.napp h3{margin:16px 0 12px;font:700 clamp(22px,4.6vw,32px)/1.4 var(--serif);color:#faf3dc}
+.napp-txt>p{margin:0 0 22px;color:rgba(250,243,220,.78);line-height:1.8}
+.napp-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;counter-reset:na}
+.napp-list li{counter-increment:na;background:rgba(250,243,220,.07);border:1px solid rgba(250,243,220,.14);border-radius:16px;padding:16px}
+.napp-list li:before{content:"0" counter(na);display:block;font:700 13px var(--sans);color:var(--accent);margin-bottom:6px;letter-spacing:.1em}
+.napp-list b{display:block;margin-bottom:4px;color:#faf3dc}
+.napp-list span{font-size:14px;line-height:1.65;color:rgba(250,243,220,.72)}
+.napp-phone{display:flex;justify-content:center;position:relative}
+.ph{width:min(240px,100%);background:#faf3dc;color:#2b1d16;border-radius:34px;padding:12px 14px 18px;border:6px solid #120c09;box-shadow:0 24px 60px rgba(0,0,0,.4);display:flex;flex-direction:column;gap:10px;transform:rotate(3deg)}
+.ph-top{display:flex;justify-content:center}.ph-top i{width:70px;height:18px;border-radius:10px;background:#120c09}
+.ph-head{display:flex;justify-content:space-between;align-items:baseline;padding:4px 2px}
+.ph-head small{color:#6b5a4e;font-size:11px}.ph-head b{font:700 16px var(--serif);letter-spacing:.12em}
+.ph-msg{background:#fffaf0;border:1px solid #e6d9b8;border-radius:14px;padding:10px 12px;font-size:12px;line-height:1.6}
+.ph-msg small{display:block;color:#8aa17a;font-weight:700;font-size:10.5px;margin-bottom:2px}
+.ph-photo{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.ph-photo span{aspect-ratio:1;border-radius:10px;background:linear-gradient(135deg,#d9c9a3,#8aa17a)}
+.ph-photo span:nth-child(2){background:linear-gradient(135deg,#c8b48a,#4a2f26)}.ph-photo span:nth-child(3){background:linear-gradient(135deg,#e6d9b8,#a8b89a)}
+.ph-pt{display:flex;justify-content:space-between;align-items:center;background:#2b1d16;color:#faf3dc;border-radius:14px;padding:10px 14px}.ph-pt small{font-size:10.5px;letter-spacing:.1em;color:#8aa17a;font-weight:700}.ph-pt b{font-size:18px}
+@media (max-width:640px){.napp{grid-template-columns:1fr}.napp-list{grid-template-columns:1fr}.napp-phone{order:-1}.ph{width:210px}}
+.rq-links{display:flex;flex-direction:column;align-items:center;gap:10px}
+.rq.end .rq-more.blog{background:var(--accent);color:#fff}
 </style>
 </head>
 <body id="top">
@@ -295,6 +318,29 @@ table.pt{min-width:620px}
       <dt>철학</dt><dd>모든 수업은 회원제로 운영되며, 다년간 축적한 회원 자료를 바탕으로 수강생별 수준에 맞춰 진행됩니다.</dd>
       <dt>Welcome</dt><dd>회원님의 지인과 가족도 자유롭게 방문해 편하게 기다리실 수 있습니다. 필요하실 때 언제든 함께 오세요.</dd>
     </dl>
+    <div class="napp" id="app">
+      <div class="napp-txt">
+        <span class="napp-eye">NARO APP · 회원 전용</span>
+        <h3>레슨이 끝나도,<br>나로의 관리는 계속됩니다.</h3>
+        <p>나로필라테스는 회원님만을 위한 전용 앱을 운영합니다. 예약과 연락부터 레슨 기록까지, 스튜디오 밖에서도 나의 변화를 한 곳에서 이어갑니다.</p>
+        <ol class="napp-list">
+          <li><b>예약과 연락</b><span>수업 예약과 스튜디오 안내, 필요한 연락을 앱에서 한 번에.</span></li>
+          <li><b>레슨 후 메모와 할 일</b><span>그날의 레슨 메모와 다음 수업까지 해볼 할 일을 가이드가 직접 보내드립니다.</span></li>
+          <li><b>수업 사진</b><span>수업 중 사진으로 달라지는 내 움직임을 눈으로 확인합니다.</span></li>
+          <li><b>NARO PASS 포인트</b><span>남은 포인트와 이용 기간을 언제든 확인하세요.</span></li>
+        </ol>
+      </div>
+      <div class="napp-phone" aria-hidden="true">
+        <div class="ph">
+          <div class="ph-top"><i></i></div>
+          <div class="ph-head"><small>오늘의 레슨</small><b>NARO</b></div>
+          <div class="ph-msg"><small>가이드 메모</small>골반 정렬이 지난주보다 훨씬 안정적이에요. 호흡에 집중해 주세요.</div>
+          <div class="ph-msg"><small>다음 수업까지 할 일</small>✓ 하루 5분 브리딩<br>✓ 롤다운 10회</div>
+          <div class="ph-photo"><span></span><span></span><span></span></div>
+          <div class="ph-pt"><small>NARO PASS</small><b>84P</b></div>
+        </div>
+      </div>
+    </div>
     <div class="res">
       <div class="cls"><i class="en">Private Lesson (P.C) 1:1</i><b>개인 레슨 1:1</b><em>온전히 나에게 집중하는 밀도 있는 레슨</em><span>필라테스 전문 가이드와 함께하는 맞춤 집중 케어를 통해 당신의 몸에 최적화된 움직임을 경험합니다.</span></div>
       <div class="cls"><i class="en">Original Pass (O.P)</i><b>그룹 레슨 · 오리지널 패스</b><em>유연한 시간 활용, 꾸준히 쌓이는 변화와 성장</em><span>한 공간에서 각자의 순서와 속도로 운동하는 자유로운 그룹레슨입니다. 오픈 시간 내에 방문해 최대 3시간까지 수련할 수 있으며, 참여 인원에 따라 가이드 1명이 회원 1~5명의 움직임을 지도합니다. 필라테스 스튜디오 본래의 운영 방식을 복원한 형태입니다. 네이버 예약에서 <strong>‘오리지널 패스’</strong>를 선택해 주세요.</span></div>
@@ -304,7 +350,7 @@ table.pt{min-width:620px}
   <section id="review">
     <h2>제가 원하는 몸으로 변하고 있어요!</h2>
     <div class="rv" role="region" aria-roledescription="carousel" aria-label="회원 후기">
-      <div class="rv-track" id="rvTrack" tabindex="0"><figure class="slide txt"><div class="rq"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">“버섯목 때문에 운동을 해도 자꾸 아팠어요.”</h3><p class="rq-body">부정맥과 버섯목 증후군으로 고민하던 회원님. 여러 운동과 치료를 경험했지만 불편함은 계속됐습니다. 그러다 나로에서 경험한 50분의 움직임, 무엇이 달랐을까요?</p><a class="rq-more" href="https://www.instagram.com/p/DeqTjjiASxr/" target="_blank" rel="noopener">더 자세한 내용은 눌러주세요 <span aria-hidden="true">→</span></a></div></figure><figure class="slide txt"><div class="rq"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">“갱년기가 오고, 아무것도 하고 싶지 않았어요.”</h3><p class="rq-body">골다공증 주사와 호르몬 치료로 몸도 마음도 지쳐 있던 회원님. 운동하러 나오는 것조차 힘들었지만, 이제는 20분도 버겁던 사이클을 1시간씩 타고 계십니다. 무엇이 달라졌을까요?</p><a class="rq-more" href="https://www.instagram.com/p/Ddxp7yOgcIQ/" target="_blank" rel="noopener">더 자세한 내용은 눌러주세요 <span aria-hidden="true">→</span></a></div></figure><figure class="slide txt"><div class="rq"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">“무릎 수술 후, 걷는 것조차 두려웠어요.”</h3><p class="rq-body">양쪽 무릎 인공관절 수술 후에도 통증이 계속돼 지팡이를 사용하던 74세 회원님. 운동을 다시 시작한 뒤, 이제는 “내일이 기다려진다”고 말씀하십니다. 어떤 변화가 있었을까요?</p><a class="rq-more" href="https://www.instagram.com/p/DdQ32-sgbtf/" target="_blank" rel="noopener">더 자세한 내용은 눌러주세요 <span aria-hidden="true">→</span></a></div></figure><figure class="slide txt"><div class="rq"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">“출산 후, 체험레슨만 4곳을 다녀봤어요.”</h3><p class="rq-body">출산 후 내 몸에 맞는 운동을 찾기 위해 여러 필라테스 센터를 방문했던 회원님. 처음에는 다른 곳을 선택했지만, 3개월 뒤 다시 나로를 찾아오셨습니다. 그 이유는 무엇이었을까요?</p><a class="rq-more" href="https://www.instagram.com/p/DcvEeacgSLP/" target="_blank" rel="noopener">더 자세한 내용은 눌러주세요 <span aria-hidden="true">→</span></a></div></figure><figure class="slide txt"><div class="rq end"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">더 많은 나로의 소식이 궁금하시다면 눌러주세요.</h3><a class="rq-more" href="https://www.instagram.com/naro.pilates/" target="_blank" rel="noopener">나로필라테스 인스타그램 <span aria-hidden="true">→</span></a></div></figure></div>
+      <div class="rv-track" id="rvTrack" tabindex="0"><figure class="slide txt"><div class="rq"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">“버섯목 때문에 운동을 해도 자꾸 아팠어요.”</h3><p class="rq-body">부정맥과 버섯목 증후군으로 고민하던 회원님. 여러 운동과 치료를 경험했지만 불편함은 계속됐습니다. 그러다 나로에서 경험한 50분의 움직임, 무엇이 달랐을까요?</p><a class="rq-more" href="https://www.instagram.com/p/DeqTjjiASxr/" target="_blank" rel="noopener">더 자세한 내용은 눌러주세요 <span aria-hidden="true">→</span></a></div></figure><figure class="slide txt"><div class="rq"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">“갱년기가 오고, 아무것도 하고 싶지 않았어요.”</h3><p class="rq-body">골다공증 주사와 호르몬 치료로 몸도 마음도 지쳐 있던 회원님. 운동하러 나오는 것조차 힘들었지만, 이제는 20분도 버겁던 사이클을 1시간씩 타고 계십니다. 무엇이 달라졌을까요?</p><a class="rq-more" href="https://www.instagram.com/p/Ddxp7yOgcIQ/" target="_blank" rel="noopener">더 자세한 내용은 눌러주세요 <span aria-hidden="true">→</span></a></div></figure><figure class="slide txt"><div class="rq"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">“무릎 수술 후, 걷는 것조차 두려웠어요.”</h3><p class="rq-body">양쪽 무릎 인공관절 수술 후에도 통증이 계속돼 지팡이를 사용하던 74세 회원님. 운동을 다시 시작한 뒤, 이제는 “내일이 기다려진다”고 말씀하십니다. 어떤 변화가 있었을까요?</p><a class="rq-more" href="https://www.instagram.com/p/DdQ32-sgbtf/" target="_blank" rel="noopener">더 자세한 내용은 눌러주세요 <span aria-hidden="true">→</span></a></div></figure><figure class="slide txt"><div class="rq"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">“출산 후, 체험레슨만 4곳을 다녀봤어요.”</h3><p class="rq-body">출산 후 내 몸에 맞는 운동을 찾기 위해 여러 필라테스 센터를 방문했던 회원님. 처음에는 다른 곳을 선택했지만, 3개월 뒤 다시 나로를 찾아오셨습니다. 그 이유는 무엇이었을까요?</p><a class="rq-more" href="https://www.instagram.com/p/DcvEeacgSLP/" target="_blank" rel="noopener">더 자세한 내용은 눌러주세요 <span aria-hidden="true">→</span></a></div></figure><figure class="slide txt"><div class="rq end"><span class="rq-bar" aria-hidden="true"></span><h3 class="rq-title">더 많은 나로의 소식이 궁금하시다면 눌러주세요.</h3><div class="rq-links"><a class="rq-more blog" href="https://blog.naver.com/naro_pilates" target="_blank" rel="noopener">나로 최근 소식 · 네이버 블로그 <span aria-hidden="true">→</span></a><a class="rq-more" href="https://www.instagram.com/naro.pilates/" target="_blank" rel="noopener">나로필라테스 인스타그램 <span aria-hidden="true">→</span></a></div></div></figure></div>
       <div class="rv-ctl" id="rvCtl">
         <button type="button" id="rvPrev" aria-label="이전 후기"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3 5 9l6 6"/></svg></button>
         <div class="rv-dots" id="rvDots"></div>
@@ -348,16 +394,6 @@ table.pt{min-width:620px}
     </div>
   </section>
 
-  <section id="app">
-    <h2>나로필라테스 전용 앱</h2>
-    <p class="lead">회원님은 나로필라테스 전용 앱으로 연락받고, 레슨 밖에서도 관리받으실 수 있습니다.</p>
-    <div class="res">
-      <div class="cls"><b>예약과 연락</b><span>수업 예약과 센터 안내를 앱에서 한 번에 확인하고, 필요한 연락도 앱으로 받아보세요.</span></div>
-      <div class="cls"><b>레슨 후 메모와 할 일</b><span>레슨이 끝나면 가이드가 그날의 메모와 다음 수업 전까지 해볼 할 일을 보내드립니다.</span></div>
-      <div class="cls"><b>수업 사진</b><span>수업 중 찍은 사진을 앱으로 받아, 내 움직임이 달라지는 과정을 직접 확인하실 수 있습니다.</span></div>
-      <div class="cls"><b>NARO PASS 포인트</b><span>남은 포인트와 이용 기간을 앱에서 언제든 확인하실 수 있습니다.</span></div>
-    </div>
-  </section>
 
   <section id="trial" class="trial">
     <h2>체험 예약</h2>
